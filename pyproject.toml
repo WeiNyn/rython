@@ -1,5 +1,5 @@
 [project]
-name = "rython"
+name = "rlython"
 version = "0.1.0"
 description = "Rust-like traits and patterns for Python"
 readme = "README.md"
